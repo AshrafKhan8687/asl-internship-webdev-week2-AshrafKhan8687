@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Week 2 - Interactive To-Do List
 
 ## Project Description
@@ -25,3 +26,6 @@ This project is an Interactive To-Do List created using HTML, CSS, and JavaScrip
 
 ## Author
 Ashraf Khan
+=======
+# asl-internship-webdev-week2-AshrafKhan8687
+>>>>>>> b131d36c026d982a978416b8e4552dc5290364f7
